@@ -1,171 +1,323 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-
-  <title>Berger Hut</title>
-  <link rel="stylesheet" type="text/css" href="styles.css">
-
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMW | The Ultimate Driving Machine</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;800&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
 </head>
-
 <body>
-	<header>
-	  <div class="logo">
-		<img src="iconlogo.png" alt="Berger Hut Logo">
-	  </div>
-	  <nav>
-		<ul>
-		  <li><a href="#home">Home</a></li>
-		  <li><a href="#about">About</a></li>
-		  <li><a href="#menu">Menu</a></li>
-		  <li><a href="#reservations">Reservations</a></li>
-		  <li><a href="#contact">Contact</a></li>
-		</ul>
-	  </nav>
-	</header>
-
-<section class="hero">
-  <div class="hero-content">
-    <h1>Welcome to Berger Hut</h1>
-    <p>Experience the Taste of Perfection</p>
-    <a href="#menu" class="btn">Explore Our Menu</a>
-  </div>
-</section>
-
-<section class="about dark-theme">
-  <div class="about-content">
-    <h2>About Berger Hut</h2>
-    <p>Experience the finest gourmet burgers in a cozy and rustic atmosphere. At Berger Hut, we are dedicated to delivering exceptional flavors that will tantalize your taste buds.</p>
-    <p>Our chefs meticulously craft each burger using locally sourced ingredients and unique flavor combinations. From juicy beef patties to mouthwatering vegetarian options, there's something for everyone.</p>
-    <a href="#menu" class="btn">Explore Our Menu</a>
-  </div>
-  <div class="about-image">
-    <img src="about-image.jpg" alt="About Image">
-  </div>
-</section>
-
-
-<section class="menu">
-  <h2>Our Menu</h2>
-  <div class="menu-items">
-    <div class="menu-item">
-      <img src="burger1.jpg" alt="Burger 1">
-      <h3>Classic Cheeseburger</h3>
-      <p>A juicy beef patty topped with melted cheese, fresh lettuce, tomato, and our special sauce. Served with a side of crispy fries.</p>
-    </div>
-    <div class="menu-item">
-      <img src="burger2.jpg" alt="Burger 2">
-      <h3>Veggie Delight</h3>
-      <p>A delicious veggie patty made from a blend of fresh vegetables and spices. Topped with avocado, sprouts, and tangy mayo. Served with a side of sweet potato fries.</p>
-    </div>
-    <div class="menu-item">
-      <img src="burger3.jpg" alt="Burger 3">
-      <h3>Spicy BBQ Burger</h3>
-      <p>A fiery burger packed with flavor! Grilled chicken breast smothered in spicy BBQ sauce, topped with jalapenos, crispy onion rings, and chipotle mayo. Served with a side of coleslaw.</p>
-    </div>
-  </div>
-</section>
-
-<section class="reservations">
-  <div class="reservation-form">
-    <h2>Make a Reservation</h2>
-    <form>
-      <input type="text" name="name" placeholder="Your Name" required>
-      <input type="email" name="email" placeholder="Your Email" required>
-      <input type="tel" name="phone" placeholder="Phone Number" required>
-      <input type="date" name="date" required>
-      <input type="time" name="time" required>
-      <textarea name="message" placeholder="Additional Message" rows="5"></textarea>
-      <button type="submit">Submit</button>
-    </form>
-  </div>
-</section>
-
-
-<section class="testimonials">
-  <h2>What Our Customers Say</h2>
-  <div class="testimonial">
-    <img src="customer1.jpg" alt="Customer 1">
-    <p>"The burgers at Berger Hut are simply amazing! The flavors are rich, and the ingredients are always fresh. It's my go-to place whenever I'm craving a delicious meal."</p>
-    <h4>John Doe</h4>
-  </div>
-  <div class="testimonial">
-    <img src="customer2.jpg" alt="Customer 2">
-    <p>"Berger Hut never disappoints! The quality of their burgers and the friendly service make it a top-notch dining experience. I highly recommend it to all burger lovers!"</p>
-    <h4>Jane Smith</h4>
-  </div>
-</section>
-
-
-<section class="gallery">
-  <h2>Gallery</h2>
-  <div class="image-grid">
-    <div class="image-item">
-      <img src="gallery1.jpg" alt="Image 1">
-    </div>
-    <div class="image-item">
-      <img src="gallery2.jpg" alt="Image 2">
-    </div>
-    <div class="image-item">
-      <img src="gallery3.jpg" alt="Image 3">
-    </div>
-    <div class="image-item">
-      <img src="gallery4.jpg" alt="Image 4">
-    </div>
-  </div>
-</section>
-
-<section class="contact">
-  <div class="contact-container">
-    <h2>Contact Us</h2>
-    <div class="contact-info">
-      <div class="info-item">
-        <i class="fas fa-map-marker-alt"></i>
-        <p>123 Main Street, City, Country</p>
-      </div>
-      <div class="info-item">
-        <i class="fas fa-phone-alt"></i>
-        <p>+1 234 567 890</p>
-      </div>
-      <div class="info-item">
-        <i class="fas fa-envelope"></i>
-        <p>info@bergerhut.com</p>
-      </div>
-    </div>
-    <form class="contact-form">
-      <input type="text" name="name" placeholder="Your Name" required>
-      <input type="email" name="email" placeholder="Your Email" required>
-      <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
-      <button type="submit">Send Message</button>
-    </form>
-  </div>
-</section>
-
-
-
-
-<footer class="footer">
-  <div class="footer-content">
-    <div class="footer-logo">
-      <img src="iconlogo.png" alt="Logo">
-    </div>
-    <nav class="footer-links">
-      <a href="#">Home</a>
-      <a href="#">About</a>
-      <a href="#">Menu</a>
-      <a href="#">Reservations</a>
-      <a href="#">Testimonials</a>
-      <a href="#">Gallery</a>
-      <a href="#">Contact</a>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-circle-notch fa-spin-pulse" style="--fa-animation-duration: 3s;"></i> BMW
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#models">Models</a></li>
+                <li><a href="#technology">Technology</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact" class="btn-nav">Configure Yours</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
     </nav>
-    <div class="footer-social">
-      <a href="#"><i class="fab fa-facebook"></i></a>
-      <a href="#"><i class="fab fa-twitter"></i></a>
-      <a href="#"><i class="fab fa-instagram"></i></a>
-    </div>
-  </div>
-  <p class="footer-text">&copy; 2023 Berger Hut. All rights reserved.</p>
-</footer>
 
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="fade-in-up">Sheer <span class="text-gradient">Driving</span> Pleasure</h1>
+            <p class="fade-in-up delay-1">Experience the perfect blend of luxury, performance, and innovation.</p>
+            <div class="hero-btns fade-in-up delay-2">
+                <a href="#models" class="btn btn-primary">Explore Models</a>
+                <a href="#video" class="btn btn-outline"><i class="fa-solid fa-play"></i> Watch Film</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to Explore</span>
+            <div class="line"></div>
+        </div>
+    </header>
 
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container stats-grid">
+            <div class="stat-item reveal">
+                <i class="fa-solid fa-gauge-high"></i>
+                <h3>3.0s</h3>
+                <p>0-60 MPH (M5)</p>
+            </div>
+            <div class="stat-item reveal">
+                <i class="fa-solid fa-horse"></i>
+                <h3>617 HP</h3>
+                <p>Maximum Power</p>
+            </div>
+            <div class="stat-item reveal">
+                <i class="fa-solid fa-bolt"></i>
+                <h3>Electric</h3>
+                <p>iX & i4 Available</p>
+            </div>
+            <div class="stat-item reveal">
+                <i class="fa-solid fa-trophy"></i>
+                <h3>#1</h3>
+                <p>Luxury Brand</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Models Showcase -->
+    <section id="models" class="models-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="reveal">The <span class="text-blue">M</span> Collection</h2>
+                <p class="reveal">Born on the track. Built for the road.</p>
+            </div>
+            
+            <div class="tabs">
+                <button class="tab-btn active" data-target="m-series">M Series</button>
+                <button class="tab-btn" data-target="electric">Electric (i)</button>
+                <button class="tab-btn" data-target="luxury">Luxury (7 & 8)</button>
+            </div>
+
+            <div class="model-content active" id="m-series">
+                <div class="model-card reveal">
+                    <div class="car-image" style="background-image: url('https://images.unsplash.com/photo-1617788138017-80ad40651399?q=80&w=2070&auto=format&fit=crop');">
+                        <div class="badge">M4 Competition</div>
+                    </div>
+                    <div class="car-details">
+                        <h3>BMW M4 Competition</h3>
+                        <p>The icon redefined. Aggressive styling meets track-ready performance.</p>
+                        <ul class="specs">
+                            <li><span>503 HP</span></li>
+                            <li><span>3.8s 0-60</span></li>
+                            <li><span>RWD/AWD</span></li>
+                        </ul>
+                        <a href="#" class="btn btn-small">Build Your M4</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="model-content" id="electric">
+                <div class="model-card reveal">
+                    <div class="car-image" style="background-image: url('https://images.unsplash.com/photo-1619767886558-efdc259cde1a?q=80&w=2070&auto=format&fit=crop');">
+                        <div class="badge">BMW iX</div>
+                    </div>
+                    <div class="car-details">
+                        <h3>BMW iX</h3>
+                        <p>The future of electric mobility. Sustainable luxury with zero emissions.</p>
+                        <ul class="specs">
+                            <li><span>516 HP</span></li>
+                            <li><span>324 mi Range</span></li>
+                            <li><span>AWD</span></li>
+                        </ul>
+                        <a href="#" class="btn btn-small">Explore iX</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="model-content" id="luxury">
+                <div class="model-card reveal">
+                    <div class="car-image" style="background-image: url('https://images.unsplash.com/photo-1555215695-3004980adade?q=80&w=2070&auto=format&fit=crop');">
+                        <div class="badge">BMW 7 Series</div>
+                    </div>
+                    <div class="car-details">
+                        <h3>BMW 7 Series</h3>
+                        <p>The pinnacle of automotive luxury. First-class travel reimagined.</p>
+                        <ul class="specs">
+                            <li><span>536 HP</span></li>
+                            <li><span>Executive Lounge</span></li>
+                            <li><span>AI Assistant</span></li>
+                        </ul>
+                        <a href="#" class="btn btn-small">Discover 7 Series</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Parallax -->
+    <section id="technology" class="tech-parallax">
+        <div class="parallax-content">
+            <h2 class="reveal">Innovation <br> <span class="text-blue">Inside Out</span></h2>
+            <p class="reveal">BMW Curved Display, Operating System 8, and Level 3 Autonomous Driving.</p>
+            <div class="tech-grid">
+                <div class="tech-item reveal">
+                    <i class="fa-solid fa-microchip"></i>
+                    <h4>AI Integration</h4>
+                </div>
+                <div class="tech-item reveal">
+                    <i class="fa-solid fa-car-battery"></i>
+                    <h4>eDrive Tech</h4>
+                </div>
+                <div class="tech-item reveal">
+                    <i class="fa-solid fa-wifi"></i>
+                    <h4>Connected Drive</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Gallery -->
+    <section id="experience" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="reveal">The <span class="text-blue">Experience</span></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1603579997967-0e2b1f4d59b3?q=80&w=2070&auto=format&fit=crop" alt="Interior">
+                    <div class="overlay">
+                        <h4>Luxury Interior</h4>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1966&auto=format&fit=crop" alt="Driving">
+                    <div class="overlay">
+                        <h4>Dynamic Handling</h4>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ed5fa?q=80&w=1974&auto=format&fit=crop" alt="Night">
+                    <div class="overlay">
+                        <h4>Night Life</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Configurator CTA -->
+    <section id="contact" class="contact-section">
+        <div class="container contact-container">
+            <div class="contact-text reveal">
+                <h2>Build Your <span class="text-blue">Ultimate</span> Machine</h2>
+                <p>Customize your BMW to your exact specifications. Choose your engine, paint, interior, and technology packages.</p>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <select>
+                        <option>Select Model</option>
+                        <option>M Series</option>
+                        <option>Electric (i)</option>
+                        <option>X Series</option>
+                    </select>
+                    <button type="submit" class="btn btn-primary full-width">Start Configuration</button>
+                </form>
+            </div>
+            <div class="contact-image reveal">
+                <img src="https://images.unsplash.com/photo-1616422285623-13ff0162193c?q=80&w=1931&auto=format&fit=crop" alt="BMW Side Profile">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h3>BMW</h3>
+                <p>The Ultimate Driving Machine</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Vehicles</a>
+                <a href="#">Electrified</a>
+                <a href="#">Services</a>
+                <a href="#">Shop</a>
+            </div>
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2023 BMW AG. All rights reserved. Concept Design.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        });
+
+        // Close menu when clicking a link
+        document.querySelectorAll('.nav-links li a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                hamburger.classList.remove('active');
+            });
+        });
+
+        // Tab Functionality for Models
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const modelContents = document.querySelectorAll('.model-content');
+
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active class from all buttons and contents
+                tabBtns.forEach(b => b.classList.remove('active'));
+                modelContents.forEach(c => c.classList.remove('active'));
+
+                // Add active class to clicked button
+                btn.classList.add('active');
+
+                // Show corresponding content
+                const target = btn.getAttribute('data-target');
+                document.getElementById(target).classList.add('active');
+            });
+        });
+
+        // Scroll Animations (Intersection Observer)
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target); // Only animate once
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
 </body>
+</html>
